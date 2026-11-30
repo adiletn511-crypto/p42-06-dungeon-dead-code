@@ -6,9 +6,9 @@
 
 | | ФИО | GitHub |
 |---|---|---|
-| Номер команды | | |
-| Студент 1 | | |
-| Студент 2 | | |
+| Номер команды |1 | |
+| Студент 1 |Нурланулы |Адилет |
+| Студент 2 |Айдарбек | Ескендир|
 
 ## Условие
 
@@ -160,9 +160,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что удалили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Мёртвый код | | |
-| 2. Неиспользуемые данные | | |
-| 3. Одна формула урона | | |
+| 1. Мёртвый код | `OldRenderer.cs` (удалён), `GameMap.cs`, `Inventory.cs`, `Shop.cs` | Удалён файл и класс `OldRenderer`. Удалены невызываемые методы `GameMap.CountWalls()`, `Inventory.Swap()` и `Shop.CheapestPrice()` |
+| 2. Неиспользуемые данные | `Monster.cs`, `Catalog.cs`, `Player.cs`, `Game.cs` | Из `Monster` и `Catalog` удалены свойство и параметр `Speed`. Из `Player` удалено свойство `Steps` и `Steps++` в `MoveTo`. Из `Game` удалено свойство `LastCommand` и `LastCommand = line` в `Execute` |
+| 3. Одна формула урона | `Combat.cs` | В `PlayerAttacks` и `MonsterAttacks` дубликаты формулы заменены на вызовы `Damage(player.Attack, monster.Armor)` и `Damage(monster.Attack, player.Armor)` |
 
 ## Как выполнить
 
